@@ -1,0 +1,32 @@
+{
+  "name": "pacs-server",
+  "version": "1.0.0",
+  "description": "PACS (Picture Archiving and Communication System) Server",
+  "main": "pacs-server.js",
+  "scripts": {
+    "start": "node pacs-server.js",
+    "dev": "nodemon pacs-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "pacs",
+    "medical",
+    "imaging",
+    "dicom",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "fs-extra": "^11.2.0",
+    "jsonwebtoken": "^9.1.2",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
